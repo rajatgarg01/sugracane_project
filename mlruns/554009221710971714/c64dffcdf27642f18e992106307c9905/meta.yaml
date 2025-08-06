@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/sugarcane_project/mlruns/554009221710971714/c64dffcdf27642f18e992106307c9905/artifacts
+end_time: 1754468100254
+entry_point_name: ''
+experiment_id: '554009221710971714'
+lifecycle_stage: active
+run_id: c64dffcdf27642f18e992106307c9905
+run_name: EfficientNet-B0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754468056683
+status: 3
+tags: []
+user_id: dell
