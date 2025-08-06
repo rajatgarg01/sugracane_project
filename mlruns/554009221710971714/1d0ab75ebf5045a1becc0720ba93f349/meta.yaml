@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/sugarcane_project/mlruns/554009221710971714/1d0ab75ebf5045a1becc0720ba93f349/artifacts
+end_time: 1754470937974
+entry_point_name: ''
+experiment_id: '554009221710971714'
+lifecycle_stage: active
+run_id: 1d0ab75ebf5045a1becc0720ba93f349
+run_name: resilient-dog-498
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754470927214
+status: 4
+tags: []
+user_id: dell

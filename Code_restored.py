@@ -178,7 +178,7 @@ def show_misclassified(model, y_true, y_pred):
 # --------------------- MODELS ------------------------ #
 mlflow.set_experiment("AutoMLflow_Ensemble")
 
-mlflow.pytorch.autolog()  # ✅ Enable autologging
+mlflow.pytorch.autolog()  # Γ£à Enable autologging
 
 # Load pretrained ResNet18
 with mlflow.start_run(run_name="ResNet18"):
@@ -192,7 +192,7 @@ with mlflow.start_run(run_name="ResNet18"):
     criterion = nn.CrossEntropyLoss()
     optimizer = torch.optim.Adam(resnet18.fc.parameters(), lr=0.001)
     print("Training ResNet18...")
-    resnet18_losses = train_model(resnet18, criterion, optimizer, epochs=10)
+    resnet18_losses = train_model(resnet18, criterion, optimizer, epochs=100)
 
     # Evaluate ResNet18
     y_true18, y_pred18 = evaluate_model(resnet18)
@@ -211,7 +211,7 @@ with mlflow.start_run(run_name="EfficientNet-B0"):
 
     optimizer = torch.optim.Adam(effnet.classifier[1].parameters(), lr=0.001)
     print("\nTraining EfficientNet-B0...")
-    effnet_losses = train_model(effnet, criterion, optimizer, epochs=10)
+    effnet_losses = train_model(effnet, criterion, optimizer, epochs=100)
 
     y_true_eff, y_pred_eff = evaluate_model(effnet)
     show_misclassified(effnet, y_true_eff, y_pred_eff)
@@ -227,7 +227,7 @@ with mlflow.start_run(run_name="ResNet50"):
 
     optimizer = torch.optim.Adam(resnet50.fc.parameters(), lr=0.001)
     print("\nTraining ResNet50...")
-    resnet50_losses = train_model(resnet50, criterion, optimizer, epochs=10)
+    resnet50_losses = train_model(resnet50, criterion, optimizer, epochs=100)
 
     y_true50, y_pred50 = evaluate_model(resnet50)
     show_misclassified(resnet50, y_true50, y_pred50)
@@ -274,6 +274,6 @@ with mlflow.start_run(run_name="Ensemble"):
     plt.show()
 
 # Save final ensemble backbone models
-#torch.save(resnet18.state_dict(), "resnet18_final.pth")
-#torch.save(effnet.state_dict(), "efficientnet_b0_final.pth")
-#torch.save(resnet50.state_dict(), "resnet50_final.pth")
+torch.save(resnet18.state_dict(), "resnet18_final1.pth")
+torch.save(effnet.state_dict(), "efficientnet_b0_final1.pth")
+torch.save(resnet50.state_dict(), "resnet50_final1.pth")

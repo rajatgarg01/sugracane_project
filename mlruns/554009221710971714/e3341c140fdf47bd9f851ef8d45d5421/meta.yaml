@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/sugarcane_project/mlruns/554009221710971714/e3341c140fdf47bd9f851ef8d45d5421/artifacts
+end_time: 1754488272913
+entry_point_name: ''
+experiment_id: '554009221710971714'
+lifecycle_stage: active
+run_id: e3341c140fdf47bd9f851ef8d45d5421
+run_name: ResNet18
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754487974335
+status: 3
+tags: []
+user_id: dell
