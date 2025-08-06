@@ -1,0 +1,10 @@
+artifact_location: file:///D:/sugarcane_project/mlruns/554009221710971714/models/m-6bdfdad9565f49a685fa13566c28f1b7/artifacts
+creation_timestamp: 1754492470425
+experiment_id: '554009221710971714'
+last_updated_timestamp: 1754492476243
+model_id: m-6bdfdad9565f49a685fa13566c28f1b7
+model_type: null
+name: resnet50_model
+source_run_id: f3ce11cb625048a69b555d19bc385180
+status: 2
+status_message: null

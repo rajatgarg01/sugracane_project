@@ -1,0 +1,23 @@
+artifact_path: file:///D:/sugarcane_project/mlruns/554009221710971714/models/m-6bdfdad9565f49a685fa13566c28f1b7/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.12.4
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.7.1+cpu
+mlflow_version: 3.2.0
+model_id: m-6bdfdad9565f49a685fa13566c28f1b7
+model_size_bytes: 94404239
+model_uuid: m-6bdfdad9565f49a685fa13566c28f1b7
+prompts: null
+run_id: f3ce11cb625048a69b555d19bc385180
+utc_time_created: '2025-08-06 15:01:10.439593'
